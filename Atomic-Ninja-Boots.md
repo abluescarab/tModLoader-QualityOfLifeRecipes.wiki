@@ -11,7 +11,7 @@ The **Atomic Ninja Boots** are part of the movement accessory line which results
     <tr>
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/AtomicNinjaBoots.png"/> <b>Atomic Ninja Boots</b></td>
         <td>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/ElementalNinjaBoots.png"/> Elemental Ninja Boots<br/>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/ElementalNinjaBoots.png"/> [[Elemental Ninja Boots]]<br/>
             <a href="https://terraria.gamepedia.com/Flower_Boots">Flower Boots</a><br/>
             <a href="https://terraria.gamepedia.com/Gravity_Globe">Gravity Glove</a>
         </td>
