@@ -1,4 +1,4 @@
-The **Orange-Tinted Goggles** are an armor piece for the head slot combining the features of [Hunter Potions](https://terraria.gamepedia.com/Hunter_Potion) and [Dangersense Potions](https://terraria.gamepedia.com/Dangersense_Potion). It is part of the [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) upgrade path that results in the [[Cybernetic Mining Multi-Tool]].
+The **Orange-Tinted Goggles** are an armor piece for the head slot combining the features of [Hunter Potions](https://terraria.gamepedia.com/Hunter_Potion) and [Dangersense Potions](https://terraria.gamepedia.com/Dangersense_Potion). It is part of the [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) upgrade path resulting in the [[Cybernetic Mining Multi-Tool]].
 
 ## Crafting
 ### Recipe
