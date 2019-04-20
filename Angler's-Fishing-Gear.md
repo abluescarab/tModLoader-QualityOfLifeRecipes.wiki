@@ -1,4 +1,3 @@
-# Angler's Fishing Gear
 The **Angler's Fishing Gear** is an accessory that combines the features of the three pieces of [Angler armor](https://terraria.gamepedia.com/Angler_armor).
 
 ## Crafting
