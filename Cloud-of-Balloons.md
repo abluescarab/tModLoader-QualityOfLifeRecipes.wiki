@@ -1,4 +1,3 @@
-# Cloud of Balloons
 The **Cloud of Balloons** is an accessory that combines the features of the [[Bunch of Balloons]] with the [Bundle of Balloons](https://terraria.gamepedia.com/Bundle_of_Balloons).
 
 ## Crafting
