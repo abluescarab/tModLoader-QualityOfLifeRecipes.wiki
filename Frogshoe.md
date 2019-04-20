@@ -1,4 +1,4 @@
-The **Frogshoe** is an accessory that combines the features of the [Frog Leg](https://terraria.gamepedia.com/Frog_Leg) and the [Lucky Horseshoe](https://terraria.gamepedia.com/Lucky_Horseshoe).
+The **Frogshoe** is an accessory that combines the features of the [Frog Leg](https://terraria.gamepedia.com/Frog_Leg) and the [Lucky Horseshoe](https://terraria.gamepedia.com/Lucky_Horseshoe). It is part of the balloon upgrade path that results in the [[Cloud of Frogshoe Balloons]].
 
 ## Crafting
 ### Recipe
