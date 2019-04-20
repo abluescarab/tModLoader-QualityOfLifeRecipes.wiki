@@ -9,7 +9,7 @@ The **Bunch of Balloons** is an accessory that combines the features of the [Far
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/BunchOfBalloons.png"/> Bunch of Baloons</td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/BunchOfBalloons.png"/> <b>Bunch of Balloons</b></td>
         <td>
             <a href="https://terraria.gamepedia.com/Fart_in_a_Balloon">Fart in a Balloon</a><br/>
             <a href="https://terraria.gamepedia.com/Honey_Balloon">Honey Balloon</a><br/>
