@@ -1,4 +1,4 @@
-The **Elemental Boots** are an accessory that combines the features of the [Lava Waders](https://terraria.gamepedia.com/Lava_Waders) and [Frostspark Boots](https://terraria.gamepedia.com/Frostspark_Boots).
+The **Elemental Boots** are an accessory that combines the features of the [Lava Waders](https://terraria.gamepedia.com/Lava_Waders) and [Frostspark Boots](https://terraria.gamepedia.com/Frostspark_Boots). They are part of the movement accessory upgrade path that results in the [[Atomic Cloud Boots]].
 
 ## Crafting
 ### Recipe
