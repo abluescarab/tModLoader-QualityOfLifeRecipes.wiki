@@ -1,4 +1,4 @@
-The **Atomic Cloud Boots** are the final accessory at the end of the movement accessory line. They combine the features of the [[Atomic Ninja Boots]] and [[Cloud of Frogshoe Balloons]].
+The **Atomic Cloud Boots** are the final accessory at the end of the movement upgrade path. They combine the features of the [[Atomic Ninja Boots]] and [[Cloud of Frogshoe Balloons]].
 
 ## Crafting
 ### Recipe
