@@ -1,0 +1,19 @@
+The **Cloud of Frogshoe Balloons** is the final accessory in the balloon accessories line. It combines the features of the [[Cloud of Balloons]] and the [[Frogshoe]].
+
+## Crafting
+### Recipe
+<table>
+    <tr>
+        <th>Result</th>
+        <th>Ingredients</th>
+        <th>Crafting station</th>
+    </tr>
+    <tr>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/CloudOfFrogshoeBalloons.png"/> <b>Cloud of Frogshoe Balloons</b></td>
+        <td>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/CloudOfBalloons.png"/> [[Cloud of Balloons]]<br/>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/Frogshoe.png"/> [[Frogshoe]]</a>
+        </td>
+        <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
+    </tr>
+</table>
