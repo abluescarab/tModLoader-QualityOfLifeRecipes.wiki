@@ -1,4 +1,3 @@
-# Atomic Cloud Boots
 The **Atomic Cloud Boots** are the final tier of the movement accessory line. They combine the features of the [[Atomic Ninja Boots]] and [[Cloud of Frogshoe Balloons]].
 
 ## Crafting
