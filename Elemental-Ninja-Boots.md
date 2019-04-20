@@ -1,4 +1,4 @@
-The **Elemental Ninja Boots** are a Hardmode accessory that combines the features of the [[Elemental Boots]] and the [Master Ninja Gear](https://terraria.gamepedia.com/Master_Ninja_Gear).
+The **Elemental Ninja Boots** are a Hardmode accessory that combines the features of the [[Elemental Boots]] and the [Master Ninja Gear](https://terraria.gamepedia.com/Master_Ninja_Gear). They are part of the movement accessory upgrade path that results in the [[Atomic Cloud Boots]].
 
 ## Crafting
 ### Recipe
