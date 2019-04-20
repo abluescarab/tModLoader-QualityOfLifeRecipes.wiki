@@ -1,4 +1,3 @@
-# Bunch of Balloons
 The **Bunch of Balloons** is an accessory that combines the features of the [Fart in a Balloon](https://terraria.gamepedia.com/Fart_in_a_Balloon), [Honey Balloon](https://terraria.gamepedia.com/Honey_Balloon), and [Sharkron Balloon](https://terraria.gamepedia.com/Sharkron_Balloon).
 
 ## Crafting
