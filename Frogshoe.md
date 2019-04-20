@@ -9,7 +9,7 @@ The **Frogshoe** is an accessory that combines the features of the [Frog Leg](ht
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/Frogshoe.png"/> Frogshoe</td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/Frogshoe.png"/> <b>Frogshoe</b></td>
         <td>
             <a href="https://terraria.gamepedia.com/Frog_Leg">Frog Leg</a><br/>
             <a href=https://terraria.gamepedia.com/Lucky_Horseshoe">Lucky Horseshoe</a>
