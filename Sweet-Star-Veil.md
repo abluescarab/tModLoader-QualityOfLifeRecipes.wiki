@@ -1,4 +1,3 @@
-# Sweet Star Veil
 The **Sweet Star Veil** is a Hardmode accessory that combines the features of the [Sweetheart Necklace](https://terraria.gamepedia.com/Sweetheart_Necklace) and [Star Veil](https://terraria.gamepedia.com/Star_Veil).
 
 ## Crafting
