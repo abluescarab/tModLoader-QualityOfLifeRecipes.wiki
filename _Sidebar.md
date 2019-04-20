@@ -1,5 +1,5 @@
 * [[Home]]
-* Accessories
+* [[Accessories]]
     * [[Angler's Fishing Gear]]
     * [[Atomic Cloud Boots]]
     * [[Atomic Ninja Boots]]
@@ -15,12 +15,12 @@
     * [[Lava Orb]]
     * [[Lifeforce Bracelet]]
     * [[Sweet Star Veil]]
-* Armor
+* [[Armor]]
     * [[Caving Gear]]
     * [[Mining Gear]]
     * [[Orange-Tinted Goggles]]
     * [[Utility Helmet]]
-* Placeables
+* [[Placeables]]
     * [[Alteration Station]]
     * [[Banners]]
         * [[Dungeon]]
