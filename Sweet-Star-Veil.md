@@ -9,7 +9,7 @@ The **Sweet Star Veil** is a Hardmode accessory that combines the features of th
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/SweetStarVeil.png"/> Sweet Star Veil</td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/SweetStarVeil.png"/> <b>Sweet Star Veil</b></td>
         <td>
             <a href="https://terraria.gamepedia.com/Sweetheart_Necklace">Sweetheart Necklace</a><br/>
             <a href=https://terraria.gamepedia.com/Star_Veil">Star Veil</a>
