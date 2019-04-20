@@ -28,4 +28,4 @@
         * [[Events]]
         * [[Pillars]]
         * [[Slimes]]
-        * [[Undead]]
+        * [[Undead|Undead Banner]]
