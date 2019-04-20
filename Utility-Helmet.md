@@ -1,4 +1,4 @@
-The **Utility Helmet** is a helmet that combines the features of the [[Orange-Tinted Goggles]] and the [[Mining Gear]]. It is the final item in the [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) upgrade path.
+The **Utility Helmet** is a helmet that combines the features of the [[Orange-Tinted Goggles]] and the [[Mining Gear]]. It is an item in the [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) upgrade path that results in the [[Cybernetic Mining Multi-Tool]].
 
 ## Crafting
 ### Recipe
