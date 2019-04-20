@@ -14,6 +14,6 @@ The **Atomic Cloud Boots** are the final accessory at the end of the movement ac
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/AtomicNinjaBoots.png"/> [[Atomic Ninja Boots]]<br/>
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/CloudOfFrogshoeBalloons.png"/> [[Cloud of Frogshoe Balloons]]
         </td>
-        <td>Tinkerer's Workshop</td>
+        <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</a></td>
     </tr>
 </table>
