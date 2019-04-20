@@ -12,7 +12,7 @@ The **Sweet Star Veil** is a Hardmode accessory that combines the features of th
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/SweetStarVeil.png"/> <b>Sweet Star Veil</b></td>
         <td>
             <a href="https://terraria.gamepedia.com/Sweetheart_Necklace">Sweetheart Necklace</a><br/>
-            <a href=https://terraria.gamepedia.com/Star_Veil">Star Veil</a>
+            <a href="https://terraria.gamepedia.com/Star_Veil">Star Veil</a>
         </td>
         <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>
