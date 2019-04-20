@@ -1,4 +1,4 @@
-The **Cloud of Balloons** is an accessory that combines the features of the [[Bunch of Balloons]] with the [Bundle of Balloons](https://terraria.gamepedia.com/Bundle_of_Balloons). It is part of the balloon accessory line that results in the [[Cloud of Frogshoe Balloons]].
+The **Cloud of Balloons** is an accessory that combines the features of the [[Bunch of Balloons]] with the [Bundle of Balloons](https://terraria.gamepedia.com/Bundle_of_Balloons). It is part of the balloon upgrade path that results in the [[Cloud of Frogshoe Balloons]].
 
 ## Crafting
 ### Recipe
