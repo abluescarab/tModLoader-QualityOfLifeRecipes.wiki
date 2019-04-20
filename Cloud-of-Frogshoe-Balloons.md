@@ -1,4 +1,4 @@
-The **Cloud of Frogshoe Balloons** is the final accessory in the balloon upgrade path. It combines the features of the [[Cloud of Balloons]] and the [[Frogshoe]].
+The **Cloud of Frogshoe Balloons** is an accessory that combines the features of the [[Cloud of Balloons]] and the [[Frogshoe]]. It is the final item in the balloon upgrade path.
 
 ## Crafting
 ### Recipe
