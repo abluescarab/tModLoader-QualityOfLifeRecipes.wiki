@@ -17,3 +17,20 @@ The **Utility Helmet** is a helmet that combines the features of the [[Orange-Ti
         <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>
 </table>
+
+### Used in
+<table>
+    <tr>
+        <th>Result</th>
+        <th>Ingredients</th>
+        <th>Crafting station</th>
+    </tr>
+    <tr>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/CyberneticMiningMultiTool.png"/> [[Cybernetic Mining Multi-Tool]]</td>
+        <td>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Armor/UtilityHelmet.png"/> <b>Utility Helmet</b><br/>
+            <a href="https://terraria.gamepedia.com/Nanites">Nanites</a>
+        </td>
+        <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
+    </tr>
+</table>
