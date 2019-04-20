@@ -1,4 +1,4 @@
-The **Utility Helmet** is an armor piece for the head slot. It combines the features of the [[Orange-Tinted Goggles]] and the [[Mining Gear]]. It is an item in the [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) upgrade path that results in the [[Cybernetic Mining Multi-Tool]].
+The **Utility Helmet** is an armor piece for the head slot combining the features of the [[Orange-Tinted Goggles]] and the [[Mining Gear]]. It is an item in the [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) upgrade path that results in the [[Cybernetic Mining Multi-Tool]].
 
 ## Crafting
 ### Recipe
