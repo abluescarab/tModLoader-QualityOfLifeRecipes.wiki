@@ -1,4 +1,3 @@
-# Atomic Ninja Boots
 The **Atomic Ninja Boots** are part of the movement accessory line which results in the [[Atomic Cloud Boots]].
 
 ## Crafting
