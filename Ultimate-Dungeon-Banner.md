@@ -10,7 +10,6 @@ The **Ultimate Dungeon Banner** is the final banner in the Dungeon banner series
     <tr>
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Placeable/Banners/Dungeon/UltimateDungeonBanner.png"/> <b>Ultimate Dungeon Banner</b></td>
         <td>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Placeable/Banners/Dungeon/DungeonBanner.png"/> [[Dungeon Banner]]<br/>
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Placeable/Banners/Dungeon/SupremeDungeonBanner.png"/> [[Supreme Dungeon Banner]]<br/>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Paladin Banner</a><br/>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Skeleton Commando Banner</a><br/>
