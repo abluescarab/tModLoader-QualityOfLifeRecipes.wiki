@@ -1,4 +1,4 @@
-The **Goblin Army Banner** is a banner that provides a buff against [Goblin Archers](https://terraria.gamepedia.com/Goblin_Archer), [Goblin Peons](https://terraria.gamepedia.com/Goblin_Peon), [Goblin Sorcerers](https://terraria.gamepedia.com/Goblin_Sorcerer), [Goblin Thieves](https://terraria.gamepedia.com/Goblin_Thief), and [Goblin Warriors](https://terraria.gamepedia.com/Goblin_Warrior).
+The **Goblin Army Banner** is a banner that provides a buff against [Goblin Army](https://terraria.gamepedia.com/Goblin_Army) enemies: [Goblin Archers](https://terraria.gamepedia.com/Goblin_Archer), [Goblin Peons](https://terraria.gamepedia.com/Goblin_Peon), [Goblin Sorcerers](https://terraria.gamepedia.com/Goblin_Sorcerer), [Goblin Thieves](https://terraria.gamepedia.com/Goblin_Thief), and [Goblin Warriors](https://terraria.gamepedia.com/Goblin_Warrior).
 
 ## Crafting
 <table>
