@@ -29,4 +29,4 @@
         * [[Events|Banners#Events]]
         * [[Pillars|Banners#Pillars]]
         * [[Slimes|Banners#Slimes]]
-        * [[Undead|Undead Banner]]
+        * [[Miscellaneous|Banners#Miscellaneous]]
