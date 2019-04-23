@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Vanilla Items]]
 * [[Accessories]]
     * [[Angler's Fishing Gear]]
     * [[Atomic Cloud Boots]]
