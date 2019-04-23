@@ -1,4 +1,4 @@
-The **Alteration Station** is a crafting used to convert ores to their alternative.
+The **Alteration Station** is a crafting station used to convert ores to their alternative.
 
 ## Crafting
 ### Recipe
