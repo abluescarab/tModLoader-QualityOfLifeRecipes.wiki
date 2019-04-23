@@ -1,5 +1,4 @@
 * [[Home]]
-* [[Added Recipes]]
 * [[Accessories]]
     * [[Angler's Fishing Gear]]
     * [[Atomic Cloud Boots]]
