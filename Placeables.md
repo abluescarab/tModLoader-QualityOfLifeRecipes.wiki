@@ -5,3 +5,4 @@
     * [[Events|Banners#Events]]
     * [[Pillars|Banners#Pillars]]
     * [[Slimes|Banners#Slimes]]
+    * [[Miscellaneous|Banners#Miscellaneous]]
