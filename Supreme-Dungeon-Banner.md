@@ -23,3 +23,25 @@ The **Supreme Dungeon Banner** is a banner that provides a buff against all enem
         <td><a href="https://terraria.gamepedia.com/Loom">Loom</td>
     </tr>
 </table>
+
+## Used in
+<table>
+    <tr>
+        <th>Result</th>
+        <th>Ingredients</th>
+        <th>Crafting station</th>
+    </tr>
+    <tr>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Placeable/Banners/Dungeon/UltimateDungeonBanner.png"/> [[Ultimate Dungeon Banner]]</td>
+        <td>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Placeable/Banners/Dungeon/SupremeDungeonBanner.png"/> <b>Supreme Dungeon Banner</b><br/>
+            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Paladin Banner</a><br/>
+            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Skeleton Commando Banner</a><br/>
+            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Skeleton Sniper Banner</a><br/>
+            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Tactical Skeleton Banner</a><br/>
+            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Bone Lee Banner</a><br/>
+            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Dungeon Spirit Banner</a><br/>
+        </td>
+        <td><a href="https://terraria.gamepedia.com/Loom">Loom</td>
+    </tr>
+</table>
