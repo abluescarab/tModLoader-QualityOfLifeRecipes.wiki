@@ -13,7 +13,7 @@ The **Atomic Ninja Boots** are a Hardmode accessory combining the features of th
         <td>
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/ElementalNinjaBoots.png"/> [[Elemental Ninja Boots]]<br/>
             <a href="https://terraria.gamepedia.com/Flower_Boots">Flower Boots</a><br/>
-            <a href="https://terraria.gamepedia.com/Gravity_Globe">Gravity Glove</a>
+            <a href="https://terraria.gamepedia.com/Gravity_Globe">Gravity Globe</a>
         </td>
         <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</a></td>
     </tr>
