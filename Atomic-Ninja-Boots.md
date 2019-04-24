@@ -1,4 +1,4 @@
-The **Atomic Ninja Boots** are a Hardmode accessory combining the features of the [[Elemental Ninja Boots]], [Flower Boots](https://terraria.gamepedia.com/Flower_Boots), and [Gravity Globe](https://terraria.gamepedia.com/Gravity_Globe). They are part of the movement accessory upgrade path that results in the [[Atomic Cloud Boots]].
+The **Atomic Ninja Boots** are a Hardmode accessory combining the features of the [[Elemental Ninja Boots]] and [Flower Boots](https://terraria.gamepedia.com/Flower_Boots). They are part of the movement accessory upgrade path that results in the [[Atomic Cloud Boots]].
 
 ## Crafting
 ### Recipe
