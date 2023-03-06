@@ -1,4 +1,4 @@
-The **Frost Moon Banner** is a banner that provides a buff against [Frost Moon](https://terraria.gamepedia.com/Frost_Moon) enemies: [Present Mimics](https://terraria.gamepedia.com/Present_Mimic), [Flockos](https://terraria.gamepedia.com/Flocko), [Gingerbread Men](https://terraria.gamepedia.com/Gingerbread_Man), [Zombie Elves](https://terraria.gamepedia.com/Zombie_Elf), [Elf Archers](https://terraria.gamepedia.com/Elf_Archer), [Nutcrackers](https://terraria.gamepedia.com/Nutcracker), [Yetis](https://terraria.gamepedia.com/Yeti), [Elf Copters](https://terraria.gamepedia.com/Elf_Copter), and [Krampuses](https://terraria.gamepedia.com/Krampus).
+The **Frost Moon Banner** is a banner that provides a buff against [Frost Moon](https://terraria.fandom.com/Frost_Moon) enemies: [Present Mimics](https://terraria.fandom.com/Present_Mimic), [Flockos](https://terraria.fandom.com/Flocko), [Gingerbread Men](https://terraria.fandom.com/Gingerbread_Man), [Zombie Elves](https://terraria.fandom.com/Zombie_Elf), [Elf Archers](https://terraria.fandom.com/Elf_Archer), [Nutcrackers](https://terraria.fandom.com/Nutcracker), [Yetis](https://terraria.fandom.com/Yeti), [Elf Copters](https://terraria.fandom.com/Elf_Copter), and [Krampuses](https://terraria.fandom.com/Krampus).
 
 ## Crafting
 <table>
@@ -10,16 +10,16 @@ The **Frost Moon Banner** is a banner that provides a buff against [Frost Moon](
     <tr>
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Placeable/Banners/Events/FrostMoonBanner.png"/> <b>Frost Moon Banner</b></td>
         <td>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Frost_Moon">Present Mimic Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Frost_Moon">Flocko Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Frost_Moon">Gingerbread Man Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Frost_Moon">Zombie Elf Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Frost_Moon">Elf Archer Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Frost_Moon">Nutcracker Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Frost_Moon">Yeti Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Frost_Moon">Elf Copter Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Frost_Moon">Krampus Banner</a>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Frost_Moon">Present Mimic Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Frost_Moon">Flocko Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Frost_Moon">Gingerbread Man Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Frost_Moon">Zombie Elf Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Frost_Moon">Elf Archer Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Frost_Moon">Nutcracker Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Frost_Moon">Yeti Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Frost_Moon">Elf Copter Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Frost_Moon">Krampus Banner</a>
         </td>
-        <td><a href="https://terraria.gamepedia.com/Loom">Loom</td>
+        <td><a href="https://terraria.fandom.com/Loom">Loom</td>
     </tr>
 </table>

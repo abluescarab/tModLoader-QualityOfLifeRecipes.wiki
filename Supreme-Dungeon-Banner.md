@@ -1,4 +1,4 @@
-The **Supreme Dungeon Banner** is a banner that provides a buff against all enemies included in the [[Dungeon Banner]] as well as [Dungeon Slimes](https://terraria.gamepedia.com/Dungeon_Slime), [Blue Armored Bones](https://terraria.gamepedia.com/Blue_Armored_Bones), [Rusty Armored Bones](https://terraria.gamepedia.com/Rusty_Armored_Bones), [Hell Armored Bones](https://terraria.gamepedia.com/Hell_Armored_Bones), [Necromancers](https://terraria.gamepedia.com/Necromancer), [Ragged Casters](https://terraria.gamepedia.com/Ragged_Caster), [Diabolists](https://terraria.gamepedia.com/Diabolist), and [Giant Cursed Skulls](https://terraria.gamepedia.com/Giant_Cursed_Skull).
+The **Supreme Dungeon Banner** is a banner that provides a buff against all enemies included in the [[Dungeon Banner]] as well as [Dungeon Slimes](https://terraria.fandom.com/Dungeon_Slime), [Blue Armored Bones](https://terraria.fandom.com/Blue_Armored_Bones), [Rusty Armored Bones](https://terraria.fandom.com/Rusty_Armored_Bones), [Hell Armored Bones](https://terraria.fandom.com/Hell_Armored_Bones), [Necromancers](https://terraria.fandom.com/Necromancer), [Ragged Casters](https://terraria.fandom.com/Ragged_Caster), [Diabolists](https://terraria.fandom.com/Diabolist), and [Giant Cursed Skulls](https://terraria.fandom.com/Giant_Cursed_Skull).
 
 ## Crafting
 <table>
@@ -11,16 +11,16 @@ The **Supreme Dungeon Banner** is a banner that provides a buff against all enem
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Placeable/Banners/Dungeon/SupremeDungeonBanner.png"/> <b>Supreme Dungeon Banner</b></td>
         <td>
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Placeable/Banners/Dungeon/DungeonBanner.png"/> [[Dungeon Banner]]<br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Dungeon Slime Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Blue Armored Bones Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Rusty Armored Bones Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Hell Armored Bones Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Necromancer Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Ragged Caster Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Diabolist Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Giant Cursed Skull Banner</a>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Dungeon">Dungeon Slime Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Dungeon">Blue Armored Bones Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Dungeon">Rusty Armored Bones Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Dungeon">Hell Armored Bones Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Dungeon">Necromancer Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Dungeon">Ragged Caster Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Dungeon">Diabolist Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Dungeon">Giant Cursed Skull Banner</a>
         </td>
-        <td><a href="https://terraria.gamepedia.com/Loom">Loom</td>
+        <td><a href="https://terraria.fandom.com/Loom">Loom</td>
     </tr>
 </table>
 
@@ -35,13 +35,13 @@ The **Supreme Dungeon Banner** is a banner that provides a buff against all enem
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Placeable/Banners/Dungeon/UltimateDungeonBanner.png"/> [[Ultimate Dungeon Banner]]</td>
         <td>
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Placeable/Banners/Dungeon/SupremeDungeonBanner.png"/> <b>Supreme Dungeon Banner</b><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Paladin Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Skeleton Commando Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Skeleton Sniper Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Tactical Skeleton Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Bone Lee Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Dungeon Spirit Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Dungeon">Paladin Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Dungeon">Skeleton Commando Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Dungeon">Skeleton Sniper Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Dungeon">Tactical Skeleton Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Dungeon">Bone Lee Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Dungeon">Dungeon Spirit Banner</a><br/>
         </td>
-        <td><a href="https://terraria.gamepedia.com/Loom">Loom</td>
+        <td><a href="https://terraria.fandom.com/Loom">Loom</td>
     </tr>
 </table>

@@ -1,4 +1,4 @@
-The **Bunch of Balloons** is an accessory that combines the features of the [Fart in a Balloon](https://terraria.gamepedia.com/Fart_in_a_Balloon), [Honey Balloon](https://terraria.gamepedia.com/Honey_Balloon), and [Sharkron Balloon](https://terraria.gamepedia.com/Sharkron_Balloon). It is part of the balloon upgrade path that results in the [[Cloud of Frogshoe Balloons]].
+The **Bunch of Balloons** is an accessory that combines the features of the [Fart in a Balloon](https://terraria.fandom.com/Fart_in_a_Balloon), [Honey Balloon](https://terraria.fandom.com/Honey_Balloon), and [Sharkron Balloon](https://terraria.fandom.com/Sharkron_Balloon). It is part of the balloon upgrade path that results in the [[Cloud of Frogshoe Balloons]].
 
 ## Crafting
 ### Recipe
@@ -11,11 +11,11 @@ The **Bunch of Balloons** is an accessory that combines the features of the [Far
     <tr>
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/BunchOfBalloons.png"/> <b>Bunch of Balloons</b></td>
         <td>
-            <a href="https://terraria.gamepedia.com/Fart_in_a_Balloon">Fart in a Balloon</a><br/>
-            <a href="https://terraria.gamepedia.com/Honey_Balloon">Honey Balloon</a><br/>
-            <a href="https://terraria.gamepedia.com/Sharkron_Balloon">Sharkron Balloon</a>
+            <a href="https://terraria.fandom.com/Fart_in_a_Balloon">Fart in a Balloon</a><br/>
+            <a href="https://terraria.fandom.com/Honey_Balloon">Honey Balloon</a><br/>
+            <a href="https://terraria.fandom.com/Sharkron_Balloon">Sharkron Balloon</a>
         </td>
-        <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
+        <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>
 </table>
 
@@ -30,8 +30,8 @@ The **Bunch of Balloons** is an accessory that combines the features of the [Far
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CloudOfBalloons.png"/> [[Cloud of Balloons]]</td>
         <td>
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/BunchOfBalloons.png"/> <b>Bunch of Balloons</b><br/>
-            <a href="https://terraria.gamepedia.com/Bundle_of_Balloons">Bundle of Balloons</a>
+            <a href="https://terraria.fandom.com/Bundle_of_Balloons">Bundle of Balloons</a>
         </td>
-        <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
+        <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>
 </table>

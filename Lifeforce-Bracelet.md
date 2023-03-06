@@ -1,4 +1,4 @@
-The **Lifeforce Bracelet** is a Hardmode accessory that combines the features of the [Charm of Myths](https://terraria.gamepedia.com/Charm_of_Myths) and the [Mana Regeneration Band](https://terraria.gamepedia.com/Mana_Regeneration_Band).
+The **Lifeforce Bracelet** is a Hardmode accessory that combines the features of the [Charm of Myths](https://terraria.fandom.com/Charm_of_Myths) and the [Mana Regeneration Band](https://terraria.fandom.com/Mana_Regeneration_Band).
 
 ## Crafting
 ### Recipe
@@ -11,9 +11,9 @@ The **Lifeforce Bracelet** is a Hardmode accessory that combines the features of
     <tr>
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/LifeforceBracelet.png"/> <b>Lifeforce Bracelet</b></td>
         <td>
-            <a href="https://terraria.gamepedia.com/Charm_of_Myths">Charm of Myths</a><br/>
-            <a href="https://terraria.gamepedia.com/Mana_Regeneration_Band">Mana Regeneration Band</a>
+            <a href="https://terraria.fandom.com/Charm_of_Myths">Charm of Myths</a><br/>
+            <a href="https://terraria.fandom.com/Mana_Regeneration_Band">Mana Regeneration Band</a>
         </td>
-        <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
+        <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>
 </table>

@@ -1,4 +1,4 @@
-The **Elemental Ninja Boots** are a Hardmode accessory that combines the features of the [[Elemental Boots]] and the [Master Ninja Gear](https://terraria.gamepedia.com/Master_Ninja_Gear). They are part of the movement accessory upgrade path that results in the [[Atomic Cloud Boots]].
+The **Elemental Ninja Boots** are a Hardmode accessory that combines the features of the [[Elemental Boots]] and the [Master Ninja Gear](https://terraria.fandom.com/Master_Ninja_Gear). They are part of the movement accessory upgrade path that results in the [[Atomic Cloud Boots]].
 
 ## Crafting
 ### Recipe
@@ -12,9 +12,9 @@ The **Elemental Ninja Boots** are a Hardmode accessory that combines the feature
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/ElementalNinjaBoots.png"/> <b>Elemental Ninja Boots</b></td>
         <td>
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/ElementalBoots.png"/> [[Elemental Boots]]<br/>
-            <a href="https://terraria.gamepedia.com/Master_Ninja_Gear">Master Ninja Gear</a>
+            <a href="https://terraria.fandom.com/Master_Ninja_Gear">Master Ninja Gear</a>
         </td>
-        <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
+        <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>
 </table>
 
@@ -29,8 +29,8 @@ The **Elemental Ninja Boots** are a Hardmode accessory that combines the feature
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/AtomicNinjaBoots.png"/> [[Atomic Ninja Boots]]</td>
         <td>
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/ElementalNinjaBoots.png"/> <b>Elemental Ninja Boots</b><br/>
-            <a href="https://terraria.gamepedia.com/Flower_Boots">Flower Boots</a>
+            <a href="https://terraria.fandom.com/Flower_Boots">Flower Boots</a>
         </td>
-        <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</a></td>
+        <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</a></td>
     </tr>
 </table>

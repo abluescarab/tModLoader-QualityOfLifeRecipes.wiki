@@ -1,4 +1,4 @@
-The **Frogshoe** is an accessory that combines the features of the [Frog Leg](https://terraria.gamepedia.com/Frog_Leg) and the [Lucky Horseshoe](https://terraria.gamepedia.com/Lucky_Horseshoe). It is part of the balloon upgrade path that results in the [[Cloud of Frogshoe Balloons]].
+The **Frogshoe** is an accessory that combines the features of the [Frog Leg](https://terraria.fandom.com/Frog_Leg) and the [Lucky Horseshoe](https://terraria.fandom.com/Lucky_Horseshoe). It is part of the balloon upgrade path that results in the [[Cloud of Frogshoe Balloons]].
 
 ## Crafting
 ### Recipe
@@ -11,10 +11,10 @@ The **Frogshoe** is an accessory that combines the features of the [Frog Leg](ht
     <tr>
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/Frogshoe.png"/> <b>Frogshoe</b></td>
         <td>
-            <a href="https://terraria.gamepedia.com/Frog_Leg">Frog Leg</a><br/>
-            <a href="https://terraria.gamepedia.com/Lucky_Horseshoe">Lucky Horseshoe</a>
+            <a href="https://terraria.fandom.com/Frog_Leg">Frog Leg</a><br/>
+            <a href="https://terraria.fandom.com/Lucky_Horseshoe">Lucky Horseshoe</a>
         </td>
-        <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
+        <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>
 </table>
 
@@ -31,6 +31,6 @@ The **Frogshoe** is an accessory that combines the features of the [Frog Leg](ht
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CloudOfBalloons.png"/> [[Cloud of Balloons]]<br/>
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/Frogshoe.png"/> <b>Frogshoe</b></a>
         </td>
-        <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
+        <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>
 </table>

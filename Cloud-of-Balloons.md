@@ -1,4 +1,4 @@
-The **Cloud of Balloons** is an accessory that combines the features of the [[Bunch of Balloons]] with the [Bundle of Balloons](https://terraria.gamepedia.com/Bundle_of_Balloons). It is part of the balloon upgrade path that results in the [[Cloud of Frogshoe Balloons]].
+The **Cloud of Balloons** is an accessory that combines the features of the [[Bunch of Balloons]] with the [Bundle of Balloons](https://terraria.fandom.com/Bundle_of_Balloons). It is part of the balloon upgrade path that results in the [[Cloud of Frogshoe Balloons]].
 
 ## Crafting
 ### Recipe
@@ -12,9 +12,9 @@ The **Cloud of Balloons** is an accessory that combines the features of the [[Bu
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CloudOfBalloons.png"/> <b>Cloud of Balloons</b></td>
         <td>
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/BunchOfBalloons.png"/> [[Bunch of Balloons]]<br/>
-            <a href="https://terraria.gamepedia.com/Bundle_of_Balloons">Bundle of Balloons</a>
+            <a href="https://terraria.fandom.com/Bundle_of_Balloons">Bundle of Balloons</a>
         </td>
-        <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
+        <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>
 </table>
 
@@ -31,6 +31,6 @@ The **Cloud of Balloons** is an accessory that combines the features of the [[Bu
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CloudOfBalloons.png"/> <b>Cloud of Balloons</b><br/>
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/Frogshoe.png"/> [[Frogshoe]]</a>
         </td>
-        <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
+        <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>
 </table>

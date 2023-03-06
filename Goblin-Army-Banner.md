@@ -1,4 +1,4 @@
-The **Goblin Army Banner** is a banner that provides a buff against [Goblin Army](https://terraria.gamepedia.com/Goblin_Army) enemies: [Goblin Archers](https://terraria.gamepedia.com/Goblin_Archer), [Goblin Peons](https://terraria.gamepedia.com/Goblin_Peon), [Goblin Sorcerers](https://terraria.gamepedia.com/Goblin_Sorcerer), [Goblin Thieves](https://terraria.gamepedia.com/Goblin_Thief), and [Goblin Warriors](https://terraria.gamepedia.com/Goblin_Warrior).
+The **Goblin Army Banner** is a banner that provides a buff against [Goblin Army](https://terraria.fandom.com/Goblin_Army) enemies: [Goblin Archers](https://terraria.fandom.com/Goblin_Archer), [Goblin Peons](https://terraria.fandom.com/Goblin_Peon), [Goblin Sorcerers](https://terraria.fandom.com/Goblin_Sorcerer), [Goblin Thieves](https://terraria.fandom.com/Goblin_Thief), and [Goblin Warriors](https://terraria.fandom.com/Goblin_Warrior).
 
 ## Crafting
 <table>
@@ -10,12 +10,12 @@ The **Goblin Army Banner** is a banner that provides a buff against [Goblin Army
     <tr>
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Placeable/Banners/Events/GoblinArmyBanner.png"/> <b>Goblin Army Banner</b></td>
         <td>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Goblin_Army">Goblin Archer Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Goblin_Army">Goblin Peon Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Goblin_Army">Goblin Sorcerer Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Goblin_Army">Goblin Thief Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Goblin_Army">Goblin Warrior Banner</a>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Goblin_Army">Goblin Archer Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Goblin_Army">Goblin Peon Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Goblin_Army">Goblin Sorcerer Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Goblin_Army">Goblin Thief Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Goblin_Army">Goblin Warrior Banner</a>
         </td>
-        <td><a href="https://terraria.gamepedia.com/Loom">Loom</td>
+        <td><a href="https://terraria.fandom.com/Loom">Loom</td>
     </tr>
 </table>

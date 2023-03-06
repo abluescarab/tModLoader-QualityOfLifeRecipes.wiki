@@ -11,9 +11,9 @@ The **Heavy-Duty Toolbox** is an accessory that combines the features of the [To
     <tr>
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/HeavyDutyToolbox.png"/> <b>Heavy-Duty Toolbox</b></td>
         <td>
-            <a href="https://terraria.gamepedia.com/Toolbox">Toolbox</a><br/>
-            <a href="https://terraria.gamepedia.com/Toolbelt">Toolbelt</a>
+            <a href="https://terraria.fandom.com/Toolbox">Toolbox</a><br/>
+            <a href="https://terraria.fandom.com/Toolbelt">Toolbelt</a>
         </td>
-        <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
+        <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>
 </table>

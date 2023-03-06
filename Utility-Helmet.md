@@ -1,4 +1,4 @@
-The **Utility Helmet** is an armor piece for the head slot combining the features of the [[Orange-Tinted Goggles]] and the [[Mining Gear]]. It is an item in the [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) upgrade path resulting in the [[Cybernetic Mining Multi-Tool]].
+The **Utility Helmet** is an armor piece for the head slot combining the features of the [[Orange-Tinted Goggles]] and the [[Mining Gear]]. It is an item in the [Night Vision Helmet](https://terraria.fandom.com/Night_Vision_Helmet) upgrade path resulting in the [[Cybernetic Mining Multi-Tool]].
 
 ## Crafting
 ### Recipe
@@ -14,7 +14,7 @@ The **Utility Helmet** is an armor piece for the head slot combining the feature
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/OrangeTintedGoggles.png"/> [[Orange-Tinted Goggles]]<br/>
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/MiningGear.png"/> [[Mining Gear]]
         </td>
-        <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
+        <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>
 </table>
 
@@ -29,8 +29,8 @@ The **Utility Helmet** is an armor piece for the head slot combining the feature
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CyberneticMiningMultiTool.png"/> [[Cybernetic Mining Multi-Tool]]</td>
         <td>
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/UtilityHelmet.png"/> <b>Utility Helmet</b><br/>
-            <a href="https://terraria.gamepedia.com/Nanites">Nanites</a>
+            <a href="https://terraria.fandom.com/Nanites">Nanites</a>
         </td>
-        <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
+        <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>
 </table>

@@ -1,4 +1,4 @@
-The **Pumpkin Moon Banner** is a banner that provides a buff against [Pumpkin Moon](https://terraria.gamepedia.com/Pumpkin_Moon) enemies: [Scarecrows](https://terraria.gamepedia.com/Scarecrow), [Splinterlings](https://terraria.gamepedia.com/Splinterling), [Hellhounds](https://terraria.gamepedia.com/Hellhound), [Poltergeists](https://terraria.gamepedia.com/Poltergeist), and [Headless Horsemen](https://terraria.gamepedia.com/Headless_Horseman).
+The **Pumpkin Moon Banner** is a banner that provides a buff against [Pumpkin Moon](https://terraria.fandom.com/Pumpkin_Moon) enemies: [Scarecrows](https://terraria.fandom.com/Scarecrow), [Splinterlings](https://terraria.fandom.com/Splinterling), [Hellhounds](https://terraria.fandom.com/Hellhound), [Poltergeists](https://terraria.fandom.com/Poltergeist), and [Headless Horsemen](https://terraria.fandom.com/Headless_Horseman).
 
 ## Crafting
 <table>
@@ -10,12 +10,12 @@ The **Pumpkin Moon Banner** is a banner that provides a buff against [Pumpkin Mo
     <tr>
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Placeable/Banners/Events/PumpkinMoonBanner.png"/> <b>Pumpkin Moon Banner</b></td>
         <td>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Pumpkin_Moon">Scarecrow Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Pumpkin_Moon">Splinterling Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Pumpkin_Moon">Hellhound Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Pumpkin_Moon">Poltergeist Banner</a><br/>
-            <a href="https://terraria.gamepedia.com/Banners_(enemy)#Pumpkin_Moon">Headless Horseman Banner</a>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Pumpkin_Moon">Scarecrow Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Pumpkin_Moon">Splinterling Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Pumpkin_Moon">Hellhound Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Pumpkin_Moon">Poltergeist Banner</a><br/>
+            <a href="https://terraria.fandom.com/Banners_(enemy)#Pumpkin_Moon">Headless Horseman Banner</a>
         </td>
-        <td><a href="https://terraria.gamepedia.com/Loom">Loom</td>
+        <td><a href="https://terraria.fandom.com/Loom">Loom</td>
     </tr>
 </table>

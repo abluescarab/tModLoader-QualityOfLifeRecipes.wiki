@@ -1,4 +1,4 @@
-The **Lava Orb** is an accessory that combines the features of the [Lava Charm](https://terraria.gamepedia.com/Lava_Charm) and [Obsidian Rose](https://terraria.gamepedia.com/Obsidian_Rose).
+The **Lava Orb** is an accessory that combines the features of the [Lava Charm](https://terraria.fandom.com/Lava_Charm) and [Obsidian Rose](https://terraria.fandom.com/Obsidian_Rose).
 
 ## Crafting
 ### Recipe
@@ -11,9 +11,9 @@ The **Lava Orb** is an accessory that combines the features of the [Lava Charm](
     <tr>
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/LavaOrb.png"/> <b>Lava Orb</b></td>
         <td>
-            <a href="https://terraria.gamepedia.com/Lava_Charm">Lava Charm</a><br/>
-            <a href="https://terraria.gamepedia.com/Obsidian_Rose">Obsidian Rose</a>
+            <a href="https://terraria.fandom.com/Lava_Charm">Lava Charm</a><br/>
+            <a href="https://terraria.fandom.com/Obsidian_Rose">Obsidian Rose</a>
         </td>
-        <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
+        <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>
 </table>
