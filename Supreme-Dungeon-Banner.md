@@ -8,9 +8,9 @@ The **Supreme Dungeon Banner** is a banner that provides a buff against all enem
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Placeable/Banners/Dungeon/SupremeDungeonBanner.png"/> <b>Supreme Dungeon Banner</b></td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Placeable/Banners/Dungeon/SupremeDungeonBanner.png"/> <b>Supreme Dungeon Banner</b></td>
         <td>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Placeable/Banners/Dungeon/DungeonBanner.png"/> [[Dungeon Banner]]<br/>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Placeable/Banners/Dungeon/DungeonBanner.png"/> [[Dungeon Banner]]<br/>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Dungeon Slime Banner</a><br/>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Blue Armored Bones Banner</a><br/>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Rusty Armored Bones Banner</a><br/>
@@ -32,9 +32,9 @@ The **Supreme Dungeon Banner** is a banner that provides a buff against all enem
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Placeable/Banners/Dungeon/UltimateDungeonBanner.png"/> [[Ultimate Dungeon Banner]]</td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Placeable/Banners/Dungeon/UltimateDungeonBanner.png"/> [[Ultimate Dungeon Banner]]</td>
         <td>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Placeable/Banners/Dungeon/SupremeDungeonBanner.png"/> <b>Supreme Dungeon Banner</b><br/>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Placeable/Banners/Dungeon/SupremeDungeonBanner.png"/> <b>Supreme Dungeon Banner</b><br/>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Paladin Banner</a><br/>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Skeleton Commando Banner</a><br/>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Skeleton Sniper Banner</a><br/>

@@ -9,7 +9,7 @@ The **Caving Gear** is an armor piece for the head slot that combines the featur
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Armor/CavingGear.png"/> <b>Caving Gear</b></td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/CavingGear.png"/> <b>Caving Gear</b></td>
         <td>
             <a href="https://terraria.gamepedia.com/Night_Vision_Helmet">Night Vision Helmet</a><br/>
             <a href="https://terraria.gamepedia.com/Spelunker_Potion">Spelunker Potion</a>
@@ -26,9 +26,9 @@ The **Caving Gear** is an armor piece for the head slot that combines the featur
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Armor/MiningGear.png"/> [[Mining Gear]]</td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/MiningGear.png"/> [[Mining Gear]]</td>
         <td>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Armor/CavingGear.png"/> <b>Caving Gear</b><br/>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/CavingGear.png"/> <b>Caving Gear</b><br/>
             <a href="https://terraria.gamepedia.com/Mining_armor">Mining Helmet</a>
         </td>
         <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>

@@ -9,7 +9,7 @@ The **Orange-Tinted Goggles** are an armor piece for the head slot combining the
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Armor/OrangeTintedGoggles.png"/> <b>Orange-Tinted Goggles</b></td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/OrangeTintedGoggles.png"/> <b>Orange-Tinted Goggles</b></td>
         <td>
             <a href="https://terraria.gamepedia.com/Goggles">Goggles</a><br/>
             <a href="https://terraria.gamepedia.com/Hunter_Potion">Hunter Potion</a> (20)<br/>
@@ -27,10 +27,10 @@ The **Orange-Tinted Goggles** are an armor piece for the head slot combining the
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Armor/UtilityHelmet.png"/> [[Utility Helmet]]</td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/UtilityHelmet.png"/> [[Utility Helmet]]</td>
         <td>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Armor/OrangeTintedGoggles.png"/> <b>Orange-Tinted Goggles</b><br/>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Armor/MiningGear.png"/> [[Mining Gear]]
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/OrangeTintedGoggles.png"/> <b>Orange-Tinted Goggles</b><br/>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/MiningGear.png"/> [[Mining Gear]]
         </td>
         <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>

@@ -8,7 +8,7 @@ The **Dungeon Banner** is a banner that provides a buff against [Angry Bones](ht
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Placeable/Banners/Dungeon/DungeonBanner.png"/> <b>Dungeon Banner</b></td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Placeable/Banners/Dungeon/DungeonBanner.png"/> <b>Dungeon Banner</b></td>
         <td>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Angry Bones Banner</a><br/>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Dark Caster Banner</a><br/>
@@ -26,9 +26,9 @@ The **Dungeon Banner** is a banner that provides a buff against [Angry Bones](ht
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Placeable/Banners/Dungeon/SupremeDungeonBanner.png"/> [[Supreme Dungeon Banner]]</td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Placeable/Banners/Dungeon/SupremeDungeonBanner.png"/> [[Supreme Dungeon Banner]]</td>
         <td>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Placeable/Banners/Dungeon/DungeonBanner.png"/> <b>Dungeon Banner</b><br/>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Placeable/Banners/Dungeon/DungeonBanner.png"/> <b>Dungeon Banner</b><br/>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Dungeon Slime Banner</a><br/>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Blue Armored Bones Banner</a><br/>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Dungeon">Rusty Armored Bones Banner</a><br/>

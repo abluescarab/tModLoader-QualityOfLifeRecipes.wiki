@@ -9,9 +9,9 @@ The **Cloud of Balloons** is an accessory that combines the features of the [[Bu
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/CloudOfBalloons.png"/> <b>Cloud of Balloons</b></td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CloudOfBalloons.png"/> <b>Cloud of Balloons</b></td>
         <td>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/BunchOfBalloons.png"/> [[Bunch of Balloons]]<br/>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/BunchOfBalloons.png"/> [[Bunch of Balloons]]<br/>
             <a href="https://terraria.gamepedia.com/Bundle_of_Balloons">Bundle of Balloons</a>
         </td>
         <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
@@ -26,10 +26,10 @@ The **Cloud of Balloons** is an accessory that combines the features of the [[Bu
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/CloudOfFrogshoeBalloons.png"/> [[Cloud of Frogshoe Balloons]]</td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CloudOfFrogshoeBalloons.png"/> [[Cloud of Frogshoe Balloons]]</td>
         <td>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/CloudOfBalloons.png"/> <b>Cloud of Balloons</b><br/>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/Frogshoe.png"/> [[Frogshoe]]</a>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CloudOfBalloons.png"/> <b>Cloud of Balloons</b><br/>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/Frogshoe.png"/> [[Frogshoe]]</a>
         </td>
         <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>

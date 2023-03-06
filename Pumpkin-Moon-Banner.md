@@ -8,7 +8,7 @@ The **Pumpkin Moon Banner** is a banner that provides a buff against [Pumpkin Mo
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Placeable/Banners/Events/PumpkinMoonBanner.png"/> <b>Pumpkin Moon Banner</b></td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Placeable/Banners/Events/PumpkinMoonBanner.png"/> <b>Pumpkin Moon Banner</b></td>
         <td>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Pumpkin_Moon">Scarecrow Banner</a><br/>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Pumpkin_Moon">Splinterling Banner</a><br/>

@@ -9,9 +9,9 @@ The **Mining Gear** is an armor piece for the head slot combining the features o
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Armor/MiningGear.png"/> <b>Mining Gear</b></td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/MiningGear.png"/> <b>Mining Gear</b></td>
         <td>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Armor/CavingGear.png"/> [[Caving Gear]]<br/>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/CavingGear.png"/> [[Caving Gear]]<br/>
             <a href="https://terraria.gamepedia.com/Mining_armor">Mining Helmet</a>
         </td>
         <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
@@ -26,10 +26,10 @@ The **Mining Gear** is an armor piece for the head slot combining the features o
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Armor/UtilityHelmet.png"/> [[Utility Helmet]]</td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/UtilityHelmet.png"/> [[Utility Helmet]]</td>
         <td>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Armor/OrangeTintedGoggles.png"/> [[Orange-Tinted Goggles]]<br/>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Armor/MiningGear.png"/> <b>Mining Gear</b>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/OrangeTintedGoggles.png"/> [[Orange-Tinted Goggles]]<br/>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/MiningGear.png"/> <b>Mining Gear</b>
         </td>
         <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>

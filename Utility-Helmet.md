@@ -9,10 +9,10 @@ The **Utility Helmet** is an armor piece for the head slot combining the feature
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Armor/UtilityHelmet.png"/> <b>Utility Helmet</b></td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/UtilityHelmet.png"/> <b>Utility Helmet</b></td>
         <td>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Armor/OrangeTintedGoggles.png"/> [[Orange-Tinted Goggles]]<br/>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Armor/MiningGear.png"/> [[Mining Gear]]
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/OrangeTintedGoggles.png"/> [[Orange-Tinted Goggles]]<br/>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/MiningGear.png"/> [[Mining Gear]]
         </td>
         <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>
@@ -26,9 +26,9 @@ The **Utility Helmet** is an armor piece for the head slot combining the feature
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/CyberneticMiningMultiTool.png"/> [[Cybernetic Mining Multi-Tool]]</td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CyberneticMiningMultiTool.png"/> [[Cybernetic Mining Multi-Tool]]</td>
         <td>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Armor/UtilityHelmet.png"/> <b>Utility Helmet</b><br/>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/UtilityHelmet.png"/> <b>Utility Helmet</b><br/>
             <a href="https://terraria.gamepedia.com/Nanites">Nanites</a>
         </td>
         <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>

@@ -1,4 +1,4 @@
-* [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Tiles/AlterationStation.png|height=15px]] [[Alteration Station]]
+* [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Tiles/AlterationStation.png|height=15px]] [[Alteration Station]]
 * [[Banners]]
     * [[Dungeon|Banners#Dungeon]]
     * [[Eclipse|Banners#Eclipse]]

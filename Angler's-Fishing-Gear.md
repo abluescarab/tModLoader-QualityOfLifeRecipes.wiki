@@ -9,7 +9,7 @@ The **Angler's Fishing Gear** is an accessory that combines the features of the 
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/AnglersFishingGear.png"/> <b>Angler's Fishing Gear</b></td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/AnglersFishingGear.png"/> <b>Angler's Fishing Gear</b></td>
         <td>
             <a href="https://terraria.gamepedia.com/Angler_armor">Angler Hat</a><br/>
             <a href="https://terraria.gamepedia.com/Angler_armor">Angler Vest</a><br/>

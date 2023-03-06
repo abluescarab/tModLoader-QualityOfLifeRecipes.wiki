@@ -8,7 +8,7 @@ The **Martian Madness Banner** is a banner that provides a buff against [Martian
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Placeable/Banners/Events/MartianMadnessBanner.png"/> <b>Martian Madness Banner</b></td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Placeable/Banners/Events/MartianMadnessBanner.png"/> <b>Martian Madness Banner</b></td>
         <td>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Martian_Madness">Scutlix Banner</a><br/>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Martian_Madness">Martian Scutlix Gunner Banner</a><br/>

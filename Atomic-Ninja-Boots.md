@@ -9,9 +9,9 @@ The **Atomic Ninja Boots** are a Hardmode accessory combining the features of th
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/AtomicNinjaBoots.png"/> <b>Atomic Ninja Boots</b></td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/AtomicNinjaBoots.png"/> <b>Atomic Ninja Boots</b></td>
         <td>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/ElementalNinjaBoots.png"/> [[Elemental Ninja Boots]]<br/>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/ElementalNinjaBoots.png"/> [[Elemental Ninja Boots]]<br/>
             <a href="https://terraria.gamepedia.com/Flower_Boots">Flower Boots</a>
         </td>
         <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</a></td>
@@ -26,10 +26,10 @@ The **Atomic Ninja Boots** are a Hardmode accessory combining the features of th
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/AtomicCloudBoots.png"/> [[Atomic Cloud Boots]]</td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/AtomicCloudBoots.png"/> [[Atomic Cloud Boots]]</td>
         <td>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/AtomicNinjaBoots.png"/> <b>Atomic Ninja Boots</b><br/>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Accessories/CloudOfFrogshoeBalloons.png"/> [[Cloud of Frogshoe Balloons]]
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/AtomicNinjaBoots.png"/> <b>Atomic Ninja Boots</b><br/>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CloudOfFrogshoeBalloons.png"/> [[Cloud of Frogshoe Balloons]]
         </td>
         <td><a href="https://terraria.gamepedia.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</a></td>
     </tr>

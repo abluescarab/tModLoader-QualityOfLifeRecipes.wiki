@@ -8,7 +8,7 @@ The **Undead Banner** is a banner that provides a buff against [Zombies](https:/
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Placeable/Banners/UndeadBanner.png"/> <b>Undead Banner</b></td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Placeable/Banners/UndeadBanner.png"/> <b>Undead Banner</b></td>
         <td>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Surface">Zombie Banner</a><br/>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Surface">Demon Eye Banner</a><br/>

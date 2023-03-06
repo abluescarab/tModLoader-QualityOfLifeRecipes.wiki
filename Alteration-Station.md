@@ -9,7 +9,7 @@ The **Alteration Station** is a crafting station used to convert ores to their a
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Tiles/AlterationStation.png"/> <b>Alteration Station</b></td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Tiles/AlterationStation.png"/> <b>Alteration Station</b></td>
         <td>
             <a href="https://terraria.gamepedia.com/Extractinator">Extractinator</a><br/>
             <a href="https://terraria.gamepedia.com/Alchemy_Table">Alchemy Table</a>

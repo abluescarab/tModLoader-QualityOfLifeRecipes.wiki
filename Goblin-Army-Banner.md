@@ -8,7 +8,7 @@ The **Goblin Army Banner** is a banner that provides a buff against [Goblin Army
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Placeable/Banners/Events/GoblinArmyBanner.png"/> <b>Goblin Army Banner</b></td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Placeable/Banners/Events/GoblinArmyBanner.png"/> <b>Goblin Army Banner</b></td>
         <td>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Goblin_Army">Goblin Archer Banner</a><br/>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Goblin_Army">Goblin Peon Banner</a><br/>

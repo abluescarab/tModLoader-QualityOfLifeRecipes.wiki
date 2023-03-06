@@ -8,7 +8,7 @@ The **Pirate Crew Banner** is a banner that provides a buff against [Pirate Inva
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Placeable/Banners/Events/PirateCrewBanner.png"/> <b>Pirate Crew Banner</b></td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Placeable/Banners/Events/PirateCrewBanner.png"/> <b>Pirate Crew Banner</b></td>
         <td>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Pirate_Invasion">Parrot Banner</a><br/>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Pirate_Invasion">Pirate Captain Banner</a><br/>

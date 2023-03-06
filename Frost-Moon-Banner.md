@@ -8,7 +8,7 @@ The **Frost Moon Banner** is a banner that provides a buff against [Frost Moon](
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/master/Items/Placeable/Banners/Events/FrostMoonBanner.png"/> <b>Frost Moon Banner</b></td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Placeable/Banners/Events/FrostMoonBanner.png"/> <b>Frost Moon Banner</b></td>
         <td>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Frost_Moon">Present Mimic Banner</a><br/>
             <a href="https://terraria.gamepedia.com/Banners_(enemy)#Frost_Moon">Flocko Banner</a><br/>
