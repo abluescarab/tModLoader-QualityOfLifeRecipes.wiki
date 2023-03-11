@@ -12,7 +12,7 @@ The **Cybernetic Mining Multi-Tool** is an accessory and the final item in the [
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CyberneticMiningMultiTool.png"/> <b>Cybernetic Mining Multi-Tool</b></td>
         <td>
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/UtilityHelmet.png"/> [[Utility Helmet]]<br/>
-            <a href="https://terraria.fandom.com/Nanites">Nanites</a>
+            <a href="https://terraria.fandom.com/Nanites">Nanites</a> (20)
         </td>
         <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>
