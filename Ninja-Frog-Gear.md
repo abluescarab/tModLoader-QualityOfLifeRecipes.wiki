@@ -9,14 +9,21 @@ The **Ninja Frog Gear** is a Hardmode accessory that combines the features of th
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td>
+        <td rowspan="2">
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/NinjaFrogGear.png"/> <b>Ninja Frog Gear</b>
         </td>
         <td>
             <a href="https://terraria.fandom.com/Frog_Flipper">Frog Flipper</a><br/>
             <a href="https://terraria.fandom.com/Master_Ninja_Gear">Master Ninja Gear</a>
         </td>
-        <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
+        <td rowspan="2"><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
+    </tr>
+    <tr>
+        <td>
+            <a href="https://terraria.fandom.com/Frog_Gear">Frog Gear</a><br/>
+            <a href="https://terraria.fandom.com/Tabi">Tabi</a><br/>
+            <a href="https://terraria.fandom.com/Black_Belt">Black Belt</a>
+        </td>
     </tr>
 </table>
 
