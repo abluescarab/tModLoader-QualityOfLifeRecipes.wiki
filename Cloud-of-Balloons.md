@@ -26,10 +26,10 @@ The **Cloud of Balloons** is an accessory that combines the features of the [[Bu
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CloudOfFrogshoeBalloons.png"/> [[Cloud of Frogshoe Balloons]]</td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CloudOfHorseshoeBalloons.png"/> [[Cloud of Horseshoe Balloons]]</td>
         <td>
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CloudOfBalloons.png"/> <b>Cloud of Balloons</b><br/>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/Frogshoe.png"/> [[Frogshoe]]</a>
+            <a href="https://terraria.fandom.com/Lucky_Horseshoe">Lucky Horseshoe</a>
         </td>
         <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>

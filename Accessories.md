@@ -4,7 +4,7 @@
 * [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/BunchOfBalloons.png|height=15px]] [[Bunch of Balloons]]
 * [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CelestialFlowerCuffs.png|height=15px]] [[Celestial Flower Cuffs]]
 * [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CloudOfBalloons.png|height=15px]] [[Cloud of Balloons]]
-* [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CloudOfFrogshoeBalloons.png|height=15px]] [[Cloud of Frogshoe Balloons]]
+* [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CloudOfHorseshoeBalloons.png|height=15px]] [[Cloud of Horseshoe Balloons]]
 * [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CyberneticMiningMultiTool.png|height=15px]] [[Cybernetic Mining Multi-Tool]]
 * [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/ElementalBoots.png|height=15px]] [[Elemental Boots]]
 * [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/ElementalNinjaBoots.png|height=15px]] [[Elemental Ninja Boots]]
