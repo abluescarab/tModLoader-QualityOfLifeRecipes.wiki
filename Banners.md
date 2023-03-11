@@ -4,9 +4,9 @@
 * [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Tiles/Banners/Dungeon/UltimateDungeonBanner.png|height=15px]] [[Ultimate Dungeon Banner]]
 
 ### Eclipse
-* [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Tiles/Banners/Events/SolarEclipseBanner.png|height=15px]] [[Solar Eclipse Banner]]
-* [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Tiles/Banners/Events/SupremeSolarEclipseBanner.png|height=15px]] [[Supreme Solar Eclipse Banner]]
-* [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Tiles/Banners/Events/UltimateSolarEclipseBanner.png|height=15px]] [[Ultimate Solar Eclipse Banner]]
+* [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Tiles/Banners/Events/SolarEclipse/SolarEclipseBanner.png|height=15px]] [[Solar Eclipse Banner]]
+* [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Tiles/Banners/Events/SolarEclipse/SupremeSolarEclipseBanner.png|height=15px]] [[Supreme Solar Eclipse Banner]]
+* [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Tiles/Banners/Events/SolarEclipse/UltimateSolarEclipseBanner.png|height=15px]] [[Ultimate Solar Eclipse Banner]]
 
 ### Events
 * [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Tiles/Banners/Events/FrostMoonBanner.png|height=15px]] [[Frost Moon Banner]]
