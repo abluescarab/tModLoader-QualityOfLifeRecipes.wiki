@@ -1,4 +1,4 @@
-The **Utility Helmet** is an armor piece for the head slot combining the features of the [[Orange-Tinted Goggles]] and the [[Mining Gear]]. It is an item in the [Night Vision Helmet](https://terraria.fandom.com/Night_Vision_Helmet) upgrade path resulting in the [[Cybernetic Mining Multi-Tool]].
+The **Utility Helmet** is an armor piece for the head slot combining the features of the [Ultrabright Helmet](https://terraria.fandom.com/wiki/Ultrabright_Helmet), [Hunter Potion](https://terraria.fandom.com/wiki/Hunter_Potion), [Trapsight Potion](https://terraria.fandom.com/wiki/Trapsight_Potion), and [Spelunker Potion](https://terraria.fandom.com/wiki/Spelunker_Potion). It can be used to make the [[Cybernetic Mining Multi-Tool]].
 
 ## Crafting
 ### Recipe
@@ -11,8 +11,10 @@ The **Utility Helmet** is an armor piece for the head slot combining the feature
     <tr>
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/UtilityHelmet.png"/> <b>Utility Helmet</b></td>
         <td>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/OrangeTintedGoggles.png"/> [[Orange-Tinted Goggles]]<br/>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/MiningGear.png"/> [[Mining Gear]]
+            <a href="https://terraria.fandom.com/wiki/Ultrabright_Helmet">Ultrabright Helmet</a><br/>
+            <a href="https://terraria.fandom.com/wiki/Hunter_Potion">Hunter Potion</a> (20)<br/>
+            <a href="https://terraria.fandom.com/wiki/Trapsight_Potion">Trapsight Potion</a> (20)<br/>
+            <a href="https://terraria.fandom.com/wiki/Spelunker_Potion">Spelunker Potion</a> (20)
         </td>
         <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>
@@ -29,7 +31,7 @@ The **Utility Helmet** is an armor piece for the head slot combining the feature
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CyberneticMiningMultiTool.png"/> [[Cybernetic Mining Multi-Tool]]</td>
         <td>
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Armor/UtilityHelmet.png"/> <b>Utility Helmet</b><br/>
-            <a href="https://terraria.fandom.com/Nanites">Nanites</a>
+            <a href="https://terraria.fandom.com/Nanites">Nanites</a> (20)
         </td>
         <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>
