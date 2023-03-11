@@ -1,4 +1,4 @@
-The **Atomic Cloud Boots** is a Hardmode accessory that combines the features of the [[Atomic Ninja Boots]] and [[Cloud of Frogshoe Balloons]]. It is the final item in the movement accessory upgrade path.
+The **Atomic Cloud Boots** is a Hardmode accessory that combines the features of the [[Atomic Ninja Boots]] and [[Cloud of Horseshoe Balloons]]. It is the final item in the movement accessory upgrade path.
 
 ## Crafting
 ### Recipe
@@ -12,7 +12,7 @@ The **Atomic Cloud Boots** is a Hardmode accessory that combines the features of
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/AtomicCloudBoots.png"/> <b>Atomic Cloud Boots</b></td>
         <td>
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/AtomicNinjaBoots.png"/> [[Atomic Ninja Boots]]<br/>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CloudOfFrogshoeBalloons.png"/> [[Cloud of Frogshoe Balloons]]
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CloudOfHorseshoeBalloons.png"/> [[Cloud of Horseshoe Balloons]]
         </td>
         <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</a></td>
     </tr>

@@ -1,4 +1,4 @@
-The **Bunch of Balloons** is an accessory that combines the features of the [Fart in a Balloon](https://terraria.fandom.com/Fart_in_a_Balloon), [Honey Balloon](https://terraria.fandom.com/Honey_Balloon), and [Sharkron Balloon](https://terraria.fandom.com/Sharkron_Balloon). It is part of the balloon upgrade path that results in the [[Cloud of Frogshoe Balloons]].
+The **Bunch of Balloons** is an accessory that combines the features of the [Fart in a Balloon](https://terraria.fandom.com/Fart_in_a_Balloon), [Honey Balloon](https://terraria.fandom.com/Honey_Balloon), and [Sharkron Balloon](https://terraria.fandom.com/Sharkron_Balloon). It is part of the balloon upgrade path that results in the [[Cloud of Horseshoe Balloons]].
 
 ## Crafting
 ### Recipe

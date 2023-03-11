@@ -29,7 +29,7 @@ The **Atomic Ninja Boots** are a Hardmode accessory combining the features of th
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/AtomicCloudBoots.png"/> [[Atomic Cloud Boots]]</td>
         <td>
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/AtomicNinjaBoots.png"/> <b>Atomic Ninja Boots</b><br/>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CloudOfFrogshoeBalloons.png"/> [[Cloud of Frogshoe Balloons]]
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CloudOfHorseshoeBalloons.png"/> [[Cloud of Horseshoe Balloons]]
         </td>
         <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</a></td>
     </tr>
