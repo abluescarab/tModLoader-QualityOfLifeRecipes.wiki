@@ -1,4 +1,4 @@
-The **Elemental Ninja Boots** are a Hardmode accessory that combines the features of the [[Elemental Boots]] and the [Master Ninja Gear](https://terraria.fandom.com/Master_Ninja_Gear). They are part of the movement accessory upgrade path that results in the [[Atomic Cloud Boots]].
+The **Elemental Ninja Boots** are a Hardmode accessory that combines the features of the [Terraspark Boots](https://terraria.fandom.com/Terraspark_Boots) and [[Ninja Frog Gear]]. They are part of the movement accessory upgrade path that results in the [[Atomic Cloud Boots]].
 
 ## Crafting
 ### Recipe
@@ -11,8 +11,8 @@ The **Elemental Ninja Boots** are a Hardmode accessory that combines the feature
     <tr>
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/ElementalNinjaBoots.png"/> <b>Elemental Ninja Boots</b></td>
         <td>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/ElementalBoots.png"/> [[Elemental Boots]]<br/>
-            <a href="https://terraria.fandom.com/Master_Ninja_Gear">Master Ninja Gear</a>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/NinjaFrogGear.png"/> [[Ninja Frog Gear]]<br/>
+            <a href="https://terraria.fandom.com/Terraspark_Boots">Terraspark Boots</a>
         </td>
         <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
     </tr>

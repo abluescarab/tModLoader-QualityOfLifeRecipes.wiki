@@ -12,4 +12,5 @@
 * [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/HeavyDutyToolbox.png|height=15px]] [[Heavy-Duty Toolbox]]
 * [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/LavaOrb.png|height=15px]] [[Lava Orb]]
 * [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/LifeforceBracelet.png|height=15px]] [[Lifeforce Bracelet]]
+* [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/NinjaFrogGear.png|height=15px]] [[Ninja Frog Gear]]
 * [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/SweetStarVeil.png|height=15px]] [[Sweet Star Veil]]
