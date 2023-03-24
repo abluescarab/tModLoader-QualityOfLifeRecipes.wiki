@@ -1,4 +1,4 @@
-The **Cybernetic Mining Multi-Tool** is an accessory and the final item in the [Night Vision Helmet](https://terraria.fandom.com/Night_Vision_Helmet) upgrade path. It has the features of the [[Utility Helmet]] but can be equipped in an accessory slot instead of replacing the player's helmet.
+The **Cybernetic Mining Multi-Tool** is an accessory in the [Night Vision Helmet](https://terraria.fandom.com/Night_Vision_Helmet) upgrade path. It has the features of the [[Utility Helmet]] but can be equipped in an accessory slot instead of replacing the player's helmet.
 
 ## Crafting
 ### Recipe
