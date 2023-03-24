@@ -1,4 +1,4 @@
-The **Angler's Fishing Gear** is an accessory that combines the features of the three pieces of [Angler armor](https://terraria.fandom.com/Angler_armor).
+The **Angler's Fishing Gear** is an accessory that combines the features of the three pieces of [Angler armor](https://terraria.fandom.com/Angler_armor) and the [Angler Tackle Bag](https://terraria.fandom.com/wiki/Angler_Tackle_Bag).
 
 ## Crafting
 ### Recipe
@@ -13,7 +13,8 @@ The **Angler's Fishing Gear** is an accessory that combines the features of the 
         <td>
             <a href="https://terraria.fandom.com/Angler_armor">Angler Hat</a><br/>
             <a href="https://terraria.fandom.com/Angler_armor">Angler Vest</a><br/>
-            <a href="https://terraria.fandom.com/Angler_armor">Angler Pants</a>
+            <a href="https://terraria.fandom.com/Angler_armor">Angler Pants</a><br/>
+            <a href="https://terraria.fandom.com/Angler_Tackle_Bag">Angler Tackle Bag</a>
         </td>
         <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</a></td>
     </tr>
