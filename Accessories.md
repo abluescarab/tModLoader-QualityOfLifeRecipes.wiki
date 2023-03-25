@@ -7,6 +7,7 @@
 * [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CloudOfHorseshoeBalloons.png|height=15px]] [[Cloud of Horseshoe Balloons]]
 * [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/CyberneticMiningMultiTool.png|height=15px]] [[Cybernetic Mining Multi-Tool]]
 * [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/ElementalNinjaBoots.png|height=15px]] [[Elemental Ninja Boots]]
+* [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/EnchantedNinjaFrogGear.png|height=15px]] [[Enchanted Ninja Frog Gear]]
 * [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/HandsFreeMiningMultiTool.png|height=15px]] [[Hands-Free Mining Multi-Tool]]
 * [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/HeavyDutyToolbox.png|height=15px]] [[Heavy-Duty Toolbox]]
 * [[https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/LavaproofFishingGear.png|height=15px]] [[Lavaproof Fishing Gear]]
