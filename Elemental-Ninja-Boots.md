@@ -11,7 +11,7 @@ The **Elemental Ninja Boots** are a Hardmode accessory that combines the feature
     <tr>
         <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/ElementalNinjaBoots.png"/> <b>Elemental Ninja Boots</b></td>
         <td>
-            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/NinjaFrogGear.png"/> [[Ninja Frog Gear]]<br/>
+            <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/EnchantedNinjaFrogGear.png"/> [[Enchanted Ninja Frog Gear]]<br/>
             <a href="https://terraria.fandom.com/Terraspark_Boots">Terraspark Boots</a>
         </td>
         <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</td>
