@@ -10,6 +10,7 @@
     * [[Cloud of Horseshoe Balloons]]
     * [[Cybernetic Mining Multi-Tool]]
     * [[Elemental Ninja Boots]]
+    * [[Enchanted Ninja Frog Gear]]
     * [[Hands-Free Mining Multi-Tool]]
     * [[Heavy-Duty Toolbox]]
     * [[Lavaproof Fishing Gear]]
