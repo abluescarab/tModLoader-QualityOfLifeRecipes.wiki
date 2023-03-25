@@ -35,10 +35,10 @@ The **Ninja Frog Gear** is a Hardmode accessory that combines the features of th
         <th>Crafting station</th>
     </tr>
     <tr>
-        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/ElementalNinjaBoots.png"/> [[Elemental Ninja Boots]]</td>
+        <td><img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/EnchantedNinjaFrogGear.png"/> [[Enchanted Ninja Frog Gear]]</td>
         <td>
             <img src="https://github.com/abluescarab/tModLoader-QualityOfLifeRecipes/blob/main/Items/Accessories/NinjaFrogGear.png"/> <b>Ninja Frog Gear</b><br/>
-            <a href="https://terraria.fandom.com/Terraspark_Boots">Terraspark Boots</a>
+            <a href="https://terraria.fandom.com/Magiluminescence">Magiluminescence</a>
         </td>
         <td><a href="https://terraria.fandom.com/Tinkerer%27s_Workshop">Tinkerer's Workshop</a></td>
     </tr>
